@@ -1,0 +1,45 @@
+name: digi
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  fluro: ^2.0.5
+  go_router: ^14.3.0
+  font_awesome_flutter: ^10.7.0
+  barcode_widget: ^2.0.4
+  sqflite: ^2.2.7
+  path: ^1.9.0
+  webview_flutter: ^4.7.0
+  lucide_icons: any
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/fonts/
+    - assets/images/
+
+  fonts:
+    - family: VNMSansDisplay
+      fonts:
+        - asset: assets/fonts/VNM Sans Display Bold.otf
+    - family: VNMSansStd
+      fonts:
+        - asset: assets/fonts/VNM Sans Std.otf
+
+
+
